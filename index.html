@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>40 Năm – Dấu ấn và Tự hào THPT Nguyễn Du</title>
+    <!-- Tải Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Cấu hình Tailwind cho font Inter */
+        html { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .bg-pattern {
+            /* Hình nền đậm chất truyền thống và uy nghiêm */
+            background-image: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)), url('https://placehold.co/1920x800/1e3a8a/ffffff?text=Anh+Truong+Nguyen+Du');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+    <script>
+        tailwind.config = {
+          theme: {
+            extend: {
+              colors: {
+                'primary-indigo': '#4f46e5',
+                'accent-gold': '#fbbf24',
+              },
+            }
+          }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- HEADER & NAVIGATION -->
+    <header class="sticky top-0 z-50 bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- Logo/Tên Trường -->
+            <a href="#hero" class="flex items-center space-x-3 text-2xl font-extrabold text-primary-indigo hover:text-indigo-700 transition duration-300">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-accent-gold" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L1 7v10l11 5 11-5V7L12 2zm0 15.98l-7-3.15V9.02l7 3.15v5.81zm9-3.15l-7 3.15v-5.81l7-3.15v5.81z"/></svg>
+                <span>THPT Nguyễn Du</span>
+            </a>
+            
+            <!-- Menu Desktop -->
+            <nav class="hidden md:flex space-x-8">
+                <a href="#hero" class="text-primary-indigo font-bold transition duration-200">Lời Ngỏ</a>
+                <a href="#legacy" class="text-gray-600 hover:text-primary-indigo font-medium transition duration-200">Dấu Ấn Truyền Thống</a>
+                <a href="#exemplary" class="text-gray-600 hover:text-primary-indigo font-medium transition duration-200">Gương Sáng Tiêu Biểu</a>
+                <a href="#rsvp" class="bg-primary-indigo text-white px-4 py-2 rounded-full font-semibold shadow-md hover:bg-indigo-700 transition duration-300">Đăng Ký Tham Dự</a>
+            </nav>
+
+            <!-- Menu Mobile Button -->
+            <button id="menu-button" class="md:hidden p-2 rounded-lg text-gray-600 hover:bg-gray-100 transition duration-200">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" /></svg>
+            </button>
+        </div>
+
+        <!-- Menu Mobile (Ẩn/Hiện bằng JS) -->
+        <div id="mobile-menu" class="hidden md:hidden pb-4 transition-all duration-300 ease-in-out">
+            <nav class="flex flex-col space-y-2 px-4">
+                <a href="#hero" class="block py-2 text-primary-indigo font-bold rounded-lg">Lời Ngỏ</a>
+                <a href="#legacy" class="block py-2 text-gray-600 hover:bg-gray-50 rounded-lg">Dấu Ấn Truyền Thống</a>
+                <a href="#exemplary" class="block py-2 text-gray-600 hover:bg-gray-50 rounded-lg">Gương Sáng Tiêu Biểu</a>
+                <a href="#rsvp" class="block py-2 text-center bg-primary-indigo text-white rounded-lg font-semibold hover:bg-indigo-700">Đăng Ký Tham Dự</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. TRANG CHỦ – LỜI NGỎ (HERO SECTION) -->
+        <section class="bg-pattern text-white py-24 md:py-36 shadow-inner" id="hero">
+            <div class="max-w-4xl mx-auto text-center px-4">
+                <h1 class="text-6xl md:text-8xl font-black mb-4 tracking-tight leading-tight">
+                    <span class="text-accent-gold block text-4xl mb-4 font-extrabold">40 NĂM – DẤU ẤN VÀ TỰ HÀO</span>
+                    Lời Ngỏ
+                </h1>
+                <p class="text-2xl md:text-3xl font-light mb-8 max-w-2xl mx-auto">
+                    Mái trường THPT Nguyễn Du: Hành trình bồi đắp tri thức (1985 - 2025)
+                </p>
+                
+                <!-- Khu vực Lời Ngỏ (Giới thiệu ý tưởng, cảm xúc, tinh thần tham gia) -->
+                <div class="bg-white/10 p-6 md:p-10 rounded-xl backdrop-blur-sm text-lg md:text-xl text-left shadow-2xl">
+                    <p class="italic mb-4 text-gray-200">
+                        "40 năm không chỉ là một con số, mà là một hành trình rực rỡ của biết bao thế hệ. Với tinh thần **Tự Hào** và lòng **Tri Ân**, chúng em thiết kế website này không chỉ để kỷ niệm, mà còn để lan tỏa ngọn lửa tri thức và nhân văn mà mái trường đã thắp lên. Mỗi dấu ấn, mỗi gương sáng là nguồn cảm hứng để thế hệ trẻ tiếp bước, khẳng định giá trị của THPT Nguyễn Du."
+                    </p>
+                    <p class="text-accent-gold font-semibold text-right mt-4">— Tập thể lớp 12A5 </p>
+                </div>
+
+                <div class="space-y-4 sm:space-y-0 sm:space-x-6 mt-10">
+                    <a href="#legacy" class="inline-block bg-accent-gold text-gray-900 font-bold py-3 px-8 rounded-full shadow-lg hover:bg-yellow-400 transform hover:scale-105 transition duration-300">
+                        Khám Phá Dấu Ấn
+                    </a>
+                    <a href="#exemplary" class="inline-block border-2 border-white text-white font-bold py-3 px-8 rounded-full shadow-lg hover:bg-white hover:text-gray-900 transition duration-300">
+                        Tìm hiểu Gương Sáng
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. DẤU ẤN TRUYỀN THỐNG: Lịch sử, thành tích, hình ảnh -->
+        <section class="py-16 md:py-24 bg-white" id="legacy">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-extrabold text-primary-indigo border-b-4 border-accent-gold inline-block pb-2">Dấu Ấn Truyền Thống</h2>
+                    <p class="mt-4 text-xl text-gray-600">Lịch sử vàng son, những thành tích tự hào qua bốn thập kỷ.</p>
+                </div>
+                
+                <!-- Timeline: Lịch sử và thành tích chính -->
+                <div class="relative wrap overflow-hidden p-10 h-full">
+                    <div class="border-2-2 absolute border-opacity-20 border-accent-gold h-full border" style="left: 50%"></div>
+                    
+                    <!-- Event 1: 1985 -->
+                    <div class="mb-8 flex justify-between items-center w-full right-timeline">
+                        <div class="order-1 w-5/12 hidden md:block"></div>
+                        <div class="z-20 flex items-center order-1 bg-primary-indigo shadow-xl w-8 h-8 rounded-full">
+                            <h1 class="mx-auto font-semibold text-lg text-white">1</h1>
+                        </div>
+                        <div class="order-1 bg-white md:w-5/12 w-full p-6 rounded-xl shadow-lg transition duration-500 hover:shadow-2xl">
+                            <h3 class="mb-3 font-bold text-gray-900 text-xl text-primary-indigo">1985: Khởi Đầu Hành Trình</h3>
+                            <p class="text-sm leading-snug tracking-wide text-gray-700 text-opacity-100">Chính thức thành lập, đặt nền móng cho tinh thần Nguyễn Du. Khóa đầu tiên ghi dấu ấn với 500 học sinh.</p>
+                        </div>
+                    </div>
+
+                    <!-- Event 2: 1995 -->
+                    <div class="mb-8 flex justify-between flex-row-reverse items-center w-full left-timeline">
+                        <div class="order-1 w-5/12 hidden md:block"></div>
+                        <div class="z-20 flex items-center order-1 bg-primary-indigo shadow-xl w-8 h-8 rounded-full">
+                            <h1 class="mx-auto font-semibold text-lg text-white">2</h1>
+                        </div>
+                        <div class="order-1 bg-white md:w-5/12 w-full p-6 rounded-xl shadow-lg transition duration-500 hover:shadow-2xl">
+                            <h3 class="mb-3 font-bold text-gray-900 text-xl text-primary-indigo">1995: Thành Tích ......</h3>
+                            <p class="text-sm leading-snug tracking-wide text-gray-700 text-opacity-100">2000:thành tích .....</p>
+                        </div>
+                    </div>
+
+                    <!-- Event 3: 2005 -->
+                    <div class="mb-8 flex justify-between items-center w-full right-timeline">
+                        <div class="order-1 w-5/12 hidden md:block"></div>
+                        <div class="z-20 flex items-center order-1 bg-primary-indigo shadow-xl w-8 h-8 rounded-full">
+                            <h1 class="mx-auto font-semibold text-lg text-white">3</h1>
+                        </div>
+                        <div class="order-1 bg-white md:w-5/12 w-full p-6 rounded-xl shadow-lg transition duration-500 hover:shadow-2xl">
+                            <h3 class="mb-3 font-bold text-gray-900 text-xl text-primary-indigo">2005: sự kiện .....</h3>
+                            <p class="text-sm leading-snug tracking-wide text-gray-700 text-opacity-100">2020:.......</p>
+                        </div>
+                    </div>
+
+                    <!-- Event 4: 2020 -->
+                    <div class="mb-8 flex justify-between flex-row-reverse items-center w-full left-timeline">
+                        <div class="order-1 w-5/12 hidden md:block"></div>
+                        <div class="z-20 flex items-center order-1 bg-primary-indigo shadow-xl w-8 h-8 rounded-full">
+                            <h1 class="mx-auto font-semibold text-lg text-white">4</h1>
+                        </div>
+                        <div class="order-1 bg-white md:w-5/12 w-full p-6 rounded-xl shadow-lg transition duration-500 hover:shadow-2xl">
+                            <h3 class="mb-3 font-bold text-gray-900 text-xl text-primary-indigo">2020: Đón nhận Huân chương Lao động</h3>
+                            <p class="text-sm leading-snug tracking-wide text-gray-700 text-opacity-100">......</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Thư Viện Dấu Ấn (Hình ảnh 40 năm) -->
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-16">
+                    <div class="text-center mb-12">
+                        <h3 class="text-3xl font-extrabold text-gray-900">Thư Viện Ảnh Dấu Ấn</h3>
+                        <p class="mt-2 text-lg text-gray-600">Cùng nhau xem lại những khoảnh khắc đẹp qua 40 năm.</p>
+                    </div>
+                    
+                    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6">
+                        <!-- Ảnh Placeholder 1 -->
+                        <div class="overflow-hidden rounded-xl shadow-lg transform hover:scale-105 transition duration-300">
+                            <img src="https://placehold.co/600x400/818cf8/ffffff?text=Lop+Hoc+Xua" alt="Ảnh kỷ niệm lớp học cũ" class="w-full h-full object-cover">
+                        </div>
+                        <!-- Ảnh Placeholder 2 -->
+                        <div class="overflow-hidden rounded-xl shadow-lg transform hover:scale-105 transition duration-300">
+                            <img src="https://placehold.co/600x400/374151/ffffff?text=San+Truong+Hien+Tai" alt="Ảnh sân trường hiện tại" class="w-full h-full object-cover">
+                        </div>
+                        <!-- Ảnh Placeholder 3 -->
+                        <div class="overflow-hidden rounded-xl shadow-lg transform hover:scale-105 transition duration-300">
+                            <img src="https://placehold.co/600x400/9ca3af/ffffff?text=Le+Truong+Thanh+Lap" alt="Ảnh lễ thành lập trường" class="w-full h-full object-cover">
+                        </div>
+                        <!-- Ảnh Placeholder 4 -->
+                        <div class="overflow-hidden rounded-xl shadow-lg transform hover:scale-105 transition duration-300">
+                            <img src="https://placehold.co/600x400/6366f1/ffffff?text=Hoc+Sinh+Gioi" alt="Ảnh học sinh giỏi" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. GƯƠNG SÁNG – THẦY CÔ VÀ HỌC SINH TIÊU BIỂU -->
+        <section class="py-16 md:py-24 bg-gray-100" id="exemplary">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-extrabold text-primary-indigo border-b-4 border-accent-gold inline-block pb-2">Gương Sáng Tiêu Biểu</h2>
+                    <p class="mt-4 text-xl text-gray-600">Tôn vinh những người đã cống hiến và làm rạng danh mái trường.</p>
+                </div>
+
+                <!-- Thầy Cô Tiêu Biểu -->
+                <h3 class="text-3xl font-bold text-gray-900 mb-8 text-center md:text-left">Thầy Cô – Những Người Lái Đò Tận Tụy</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
+                    <!-- Giáo viên 1 (Ảnh trắng) -->
+                    <div class="bg-white rounded-xl shadow-xl overflow-hidden text-center p-6 border-t-4 border-primary-indigo">
+                        <img src="https://placehold.co/300x300/ffffff/ffffff?text=Ảnh+Thầy+Cô+A" alt="Ảnh Thầy/Cô A" class="w-32 h-32 mx-auto rounded-full object-cover mb-4 ring-4 ring-accent-gold/50">
+                        <h4 class="text-xl font-bold text-primary-indigo">TS. Nguyễn Văn A</h4>
+                        <p class="text-gray-600 text-sm italic mb-3">Cựu Hiệu Trưởng (1990 - 2000)</p>
+                        <p class="text-sm text-gray-700">Người đặt nền móng vững chắc cho thành công học thuật của trường trong thập niên 90.</p>
+                    </div>
+                    <!-- Giáo viên 2 (Ảnh trắng) -->
+                    <div class="bg-white rounded-xl shadow-xl overflow-hidden text-center p-6 border-t-4 border-primary-indigo">
+                        <img src="https://placehold.co/300x300/ffffff/ffffff?text=Ảnh+Thầy+Cô+B" alt="Ảnh Thầy/Cô B" class="w-32 h-32 mx-auto rounded-full object-cover mb-4 ring-4 ring-accent-gold/50">
+                        <h4 class="text-xl font-bold text-primary-indigo">Cô Trần Thị B</h4>
+                        <p class="text-gray-600 text-sm italic mb-3">Giáo viên Toán Tiêu biểu</p>
+                        <p class="text-sm text-gray-700">20 năm cống hiến, bồi dưỡng 15 học sinh đạt giải quốc tế và khu vực.</p>
+                    </div>
+                    <!-- Giáo viên 3 (Ảnh trắng) -->
+                    <div class="bg-white rounded-xl shadow-xl overflow-hidden text-center p-6 border-t-4 border-primary-indigo">
+                        <img src="https://placehold.co/300x300/ffffff/ffffff?text=Ảnh+Thầy+Cô+C" alt="Ảnh Thầy/Cô C" class="w-32 h-32 mx-auto rounded-full object-cover mb-4 ring-4 ring-accent-gold/50">
+                        <h4 class="text-xl font-bold text-primary-indigo">Thầy Lê Đình C</h4>
+                        <p class="text-gray-600 text-sm italic mb-3">Chủ nhiệm CLB Văn Học</p>
+                        <p class="text-sm text-gray-700">Tâm hồn truyền cảm hứng, đưa Nguyễn Du trở thành điểm sáng về văn học.</p>
+                    </div>
+                    <!-- Giáo viên 4 (Ảnh trắng) -->
+                    <div class="bg-white rounded-xl shadow-xl overflow-hidden text-center p-6 border-t-4 border-primary-indigo">
+                        <img src="https://placehold.co/300x300/ffffff/ffffff?text=Ảnh+Thầy+Cô+D" alt="Ảnh Thầy/Cô D" class="w-32 h-32 mx-auto rounded-full object-cover mb-4 ring-4 ring-accent-gold/50">
+                        <h4 class="text-xl font-bold text-primary-indigo">Cô Phạm Thu D</h4>
+                        <p class="text-gray-600 text-sm italic mb-3">Giáo viên Ngữ Văn</p>
+                        <p class="text-sm text-gray-700">Giáo viên dạy giỏi cấp thành phố, luôn đổi mới phương pháp giảng dạy.</p>
+                    </div>
+                </div>
+
+                <!-- Học Sinh Tiêu Biểu -->
+                <h3 class="text-3xl font-bold text-gray-900 mb-8 text-center md:text-left">Học Sinh – Những Mầm Non Tương Lai</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Học sinh 1 (Ảnh trắng) -->
+                    <div class="bg-white rounded-xl shadow-xl overflow-hidden text-center p-6 border-t-4 border-accent-gold">
+                        <img src="https://placehold.co/300x300/ffffff/ffffff?text=Ảnh+Học+Sinh+X" alt="Ảnh Học Sinh X" class="w-32 h-32 mx-auto rounded-full object-cover mb-4 ring-4 ring-primary-indigo/50">
+                        <h4 class="text-xl font-bold text-primary-indigo">Lê Minh X</h4>
+                        <p class="text-gray-600 text-sm italic mb-3">Cựu học sinh Khóa 15</p>
+                        <p class="text-sm text-gray-700">thành tích .....</p>
+                    </div>
+                    <!-- Học sinh 2 (Ảnh trắng) -->
+                    <div class="bg-white rounded-xl shadow-xl overflow-hidden text-center p-6 border-t-4 border-accent-gold">
+                        <img src="https://placehold.co/300x300/ffffff/ffffff?text=Ảnh+Học+Sinh+Y" alt="Ảnh Học Sinh Y" class="w-32 h-32 mx-auto rounded-full object-cover mb-4 ring-4 ring-primary-indigo/50">
+                        <h4 class="text-xl font-bold text-primary-indigo">Phạm Thị Y</h4>
+                        <p class="text-gray-600 text-sm italic mb-3">Học sinh Khóa 40</p>
+                        <p class="text-sm text-gray-700">Thủ khoa đầu vào của trường năm 2025, gương mặt đoàn viên tiêu biểu.</p>
+                    </div>
+                    <!-- Học sinh 3 (Ảnh trắng) -->
+                    <div class="bg-white rounded-xl shadow-xl overflow-hidden text-center p-6 border-t-4 border-accent-gold">
+                        <img src="https://placehold.co/300x300/ffffff/ffffff?text=Ảnh+Học+Sinh+Z" alt="Ảnh Học Sinh Z" class="w-32 h-32 mx-auto rounded-full object-cover mb-4 ring-4 ring-primary-indigo/50">
+                        <h4 class="text-xl font-bold text-primary-indigo">Nguyễn Văn Z</h4>
+                        <p class="text-gray-600 text-sm italic mb-3">Cựu học sinh Khóa 25</p>
+                        <p class="text-sm text-gray-700">Doanh nhân thành đạt, đóng góp lớn vào Quỹ học bổng của trường.</p>
+                    </div>
+                    <!-- Học sinh 4 (Ảnh trắng) -->
+                    <div class="bg-white rounded-xl shadow-xl overflow-hidden text-center p-6 border-t-4 border-accent-gold">
+                        <img src="https://placehold.co/300x300/ffffff/ffffff?text=Ảnh+Học+Sinh+K" alt="Ảnh Học Sinh K" class="w-32 h-32 mx-auto rounded-full object-cover mb-4 ring-4 ring-primary-indigo/50">
+                        <h4 class="text-xl font-bold text-primary-indigo">Đỗ Mai K</h4>
+                        <p class="text-gray-600 text-sm italic mb-3">Học sinh Khóa 38</p>
+                        <p class="text-sm text-gray-700">Thành tích .</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ĐĂNG KÝ THAM DỰ (RSVP) - Giữ nguyên -->
+        <section class="py-16 md:py-24 bg-primary-indigo" id="rsvp">
+            <div class="max-w-xl mx-auto px-4 sm:px-6 lg:px-8 text-white">
+                <div class="text-center mb-10">
+                    <h2 class="text-4xl font-extrabold border-b-4 border-accent-gold inline-block pb-2">Đăng Ký Tham Dự</h2>
+                    <p class="mt-4 text-xl font-light">Hãy cho chúng tôi biết bạn sẽ tham gia để chúng tôi có thể sắp xếp tốt nhất.</p>
+                </div>
+
+                <form class="space-y-6 bg-white p-8 rounded-xl shadow-2xl text-gray-800">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-700">Họ và Tên</label>
+                        <input type="text" id="name" name="name" required class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-lg shadow-sm focus:ring-primary-indigo focus:border-primary-indigo transition duration-200">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-700">Email</label>
+                        <input type="email" id="email" name="email" required class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-lg shadow-sm focus:ring-primary-indigo focus:border-primary-indigo transition duration-200">
+                    </div>
+                    <div>
+                        <label for="class_year" class="block text-sm font-medium text-gray-700">Khóa/Năm Tốt Nghiệp</label>
+                        <input type="text" id="class_year" name="class_year" placeholder="Ví dụ: K20 (2018-2021)" class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-lg shadow-sm focus:ring-primary-indigo focus:border-primary-indigo transition duration-200">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Bạn sẽ tham gia?</label>
+                        <div class="flex space-x-4">
+                            <label class="flex items-center space-x-2">
+                                <input type="radio" name="attendance" value="full" required class="form-radio text-primary-indigo focus:ring-primary-indigo">
+                                <span>Toàn bộ chương trình</span>
+                            </label>
+                            <label class="flex items-center space-x-2">
+                                <input type="radio" name="attendance" value="half" class="form-radio text-primary-indigo focus:ring-primary-indigo">
+                                <span>Chỉ buổi lễ chính</span>
+                            </label>
+                        </div>
+                    </div>
+                    <button type="submit" class="w-full bg-accent-gold text-gray-900 font-bold py-3 px-4 rounded-lg shadow-md hover:bg-yellow-400 transform hover:scale-[1.01] transition duration-300">
+                        Gửi Đăng Ký
+                    </button>
+                    <!-- Chú thích: Thay thế form submit thật bằng code backend -->
+                    <p class="text-center text-xs text-gray-500 mt-4">Lưu ý: Đây là form mẫu, không có chức năng gửi dữ liệu thực tế.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-2xl font-bold mb-4 text-accent-gold">Trường THPT Nguyễn Du</p>
+            <p class="text-sm mb-6">Kỷ Niệm 40 Năm Thành Lập (1985 - 2025)</p>
+            
+            <div class="flex justify-center space-x-6 mb-8 text-gray-400">
+                <a href="#" class="hover:text-primary-indigo transition duration-300">Địa chỉ: [Địa chỉ trường]</a>
+                <a href="#" class="hover:text-primary-indigo transition duration-300">Email: [Email liên hệ]</a>
+                <a href="#" class="hover:text-primary-indigo transition duration-300">Điện thoại: [Số điện thoại]</a>
+            </div>
+
+            <p class="text-xs text-gray-500 mt-8">Bản quyền &copy; 2025 THPT Nguyễn Du. Phát triển cho sự kiện Kỷ Niệm 40 Năm.</p>
+        </div>
+    </footer>
+    
+    <!-- JavaScript cho tương tác Mobile Menu -->
+    <script>
+        const menuButton = document.getElementById('menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Đóng menu khi click vào link trên mobile
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
